@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/main.swift
+!/ax.swift
+!/storage.swift
+!/build.sh
+!/assets/
+!/assets/AppIcon.png
